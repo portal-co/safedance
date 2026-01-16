@@ -1,0 +1,1 @@
+{"name":"@portal-solutions/safedance","workspaces":[],"type":"module","description":"Handle fundamentally-unsafe protocols safely by using alternate languages or frameworks","devDependencies":{"zshy":"^0.7.0"}}
